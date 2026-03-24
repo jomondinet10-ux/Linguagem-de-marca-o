@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurante Sabor Caseiro</title>
+</head>
+
+<body>
+
+    <!-- Identidade do restaurante -->
+    <header>
+        <h1>Restaurante Sabor Caseiro</h1>
+        <p>Comida simples, feita com carinho</p>
+    </header>
+
+    <main>
+
+        <!-- Cardápio -->
+        <section>
+            <h2>Cardápio</h2>
+
+            <article>
+                <h3>Pratos</h3>
+                <ul>
+                    <li>Feijoada</li>
+                    <li>Frango grelhado</li>
+                    <li>Macarrão</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Bebidas</h3>
+                <ul>
+                    <li>Refrigerante</li>
+                    <li>Suco natural</li>
+                    <li>Água</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Preços -->
+        <section>
+            <h2>Preços</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Feijoada</td>
+                        <td>R$ 25,00</td>
+                    </tr>
+                    <tr>
+                        <td>Frango grelhado</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Macarrão</td>
+                        <td>R$ 18,00</td>
+                    </tr>
+                    <tr>
+                        <td>Refrigerante</td>
+                        <td>R$ 6,00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <!-- Pedido simples -->
+        <section>
+            <h2>Fazer Pedido</h2>
+
+            <form>
+
+                <label for="nome">Seu nome:</label><br>
+                <input type="text" id="nome" name="nome"><br><br>
+
+                <label for="pedido">Escolha o produto:</label><br>
+                <select id="pedido" name="pedido">
+                    <option>Feijoada</option>
+                    <option>Frango grelhado</option>
+                    <option>Macarrão</option>
+                    <option>Refrigerante</option>
+                </select><br><br>
+
+                <label for="quantidade">Quantidade:</label><br>
+                <input type="number" id="quantidade" name="quantidade"><br><br>
+
+                <button type="submit">Enviar Pedido</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Contato -->
+    <footer>
+        <h2>Contato</h2>
+        <address>
+            <p>Telefone: (00) 0000-0000</p>
+            <p>Endereço: Rua Exemplo, 123</p>
+        </address>
+    </footer>
+
+</body>
+</html>
