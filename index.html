@@ -1,27 +1,105 @@
 <!DOCTYPE html>
-<html>
-    <img src="assets/imagens/Perfil.crdownload">
-  <head>
-    <title> Currículo </title>
-  </head>
-  
-  <body>
-      <h1 class="title"> JOÃO MONTEIRO DIAS NETO </h1>
-      <header>
-        <H2> PERFIL </H2>
-        <p> Sou estudante de Análise e Desenvolvimento de Sistemas (ADS), com atuação atual como Coordenador de Manutenções em uma empresa de engenharia. Possuo perfil focado, proativo e organizado, com experiência na coordenação de atividades, acompanhamento de demandas e busca constante por soluções eficientes. Estou sempre em desenvolvimento profissional, buscando aplicar conhecimentos técnicos e contribuir para a melhoria contínua dos processos. </p>
-        <H2> DADOS PESSOAIS </H2>
-        <ul> 
-        <li> Av. Encanta Moça 89, Pina, Pernambuco, Brasil</li>
-        <li> 21 anos </li>
-        <li> 81 99770-7804 </li>
-        <li> Email: Jomondinet10@outlook.com</li>
-        </ul>
-        <h2> INSTITUIÇÃO DE ENSINO</h2>
-        <UL> 
-        <LI> Faculdade alpha </LI>
-        <p> Superior cursando - Análise e Desenvolvimento de Sistemas </p>
-        </UL>
-      </header>
-  </body>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Colégio Futuro</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #1e4ed8;
+            color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .botao {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            width: 200px;
+            border: 1px solid #ccc;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        .formulario input, .formulario select {
+            margin: 5px;
+            padding: 8px;
+        }
+
+        .btn-agendar {
+            background-color: #1e4ed8;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            margin-top: 30px;
+            background-color: #222;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Colégio Futuro</h1>
+        <p>Educação que transforma vidas</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Cursos</h2>
+
+        <button class="botao">Ensino Fundamental</button>
+        <button class="botao">Ensino Médio</button>
+        <button class="botao">Técnico em Informática</button>
+
+        <h2>Estrutura</h2>
+        <p>✔ Salas modernas</p>
+        <p>✔ Laboratórios</p>
+        <p>✔ Biblioteca</p>
+
+        <h2>Agende uma visita</h2>
+
+        <div class="formulario">
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Email">
+            <input type="date">
+
+            <select>
+                <option>Manhã</option>
+                <option>Tarde</option>
+                <option>Noite</option>
+            </select>
+
+            <br><br>
+            <button class="btn-agendar">Agendar</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© Colégio Futuro</p>
+    </footer>
+
+</body>
 </html>
